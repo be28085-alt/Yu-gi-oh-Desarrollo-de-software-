@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="lib">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/yugioh/lib/tritonus-share-0.3.7-2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/yugioh/lib/vorbisspi-1.0.3-2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/yugioh/lib/json-20230227.jar!/" />
+      <root url="jar://$PROJECT_DIR$/yugioh/lib/jorbis-0.0.17-2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
